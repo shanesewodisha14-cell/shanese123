@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<!-- saved from url=(0048)https://heartfelt-dasik-439aac.netlify.app/#work -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shanese Designs creates expressive logos, certificates, and visual identities with personality and purpose.">
+  <meta name="theme-color" content="#f4efe5">
+  <title>Shanese Designs — Logos, Certificates &amp; Brand Identity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./Shanese Designs — Logos, Certificates &amp; Brand Identity_files/css2" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #f4efe5;
+      --paper-deep: #e8dfd0;
+      --ink: #1d1c1a;
+      --muted: #6f6a62;
+      --coral: #e45f47;
+      --green: #315b4c;
+      --gold: #d7a842;
+      --line: rgba(29, 28, 26, 0.18);
+      --white: #fffdf8;
+      --pad: clamp(1.25rem, 4vw, 4.5rem);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 85% 4%, rgba(228, 95, 71, 0.13), transparent 28rem),
+        var(--paper);
+      font-family: "Manrope", sans-serif;
+      overflow-x: hidden;
+    }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: 20;
+      pointer-events: none;
+      opacity: 0.055;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.85'/%3E%3C/svg%3E");
+    }
+    a { color: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    button { font: inherit; }
+    ::selection { color: var(--white); background: var(--coral); }
+
+    .skip-link {
+      position: fixed;
+      top: 1rem;
+      left: 1rem;
+      z-index: 100;
+      padding: .75rem 1rem;
+      background: var(--ink);
+      color: var(--white);
+      transform: translateY(-200%);
+    }
+    .skip-link:focus { transform: translateY(0); }
+
+    .site-header {
+      min-height: 100svh;
+      padding: 0 var(--pad) 2rem;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      position: relative;
+    }
+    .nav {
+      height: 92px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--line);
+    }
+    .logo {
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: .7rem;
+      font-weight: 700;
+      letter-spacing: -.03em;
+    }
+    .logo-mark {
+      width: 2.1rem;
+      aspect-ratio: 1;
+      display: grid;
+      place-items: center;
+      color: var(--white);
+      background: var(--coral);
+      border-radius: 50% 50% 12% 50%;
+      transform: rotate(-10deg);
+    }
+    .logo-mark span { transform: rotate(10deg); }
+    .nav-links { display: flex; align-items: center; gap: clamp(1.25rem, 3vw, 3rem); }
+    .nav-links a {
+      text-decoration: none;
+      font: 500 .72rem "DM Mono", monospace;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      position: relative;
+    }
+    .nav-links a:not(.nav-cta)::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 100%;
+      bottom: -.35rem;
+      height: 1px;
+      background: currentColor;
+      transition: right .25s ease;
+    }
+    .nav-links a:hover::after { right: 0; }
+    .nav-cta {
+      padding: .8rem 1.15rem;
+      border: 1px solid var(--ink);
+      border-radius: 100px;
+      transition: color .25s ease, background .25s ease;
+    }
+    .nav-cta:hover { color: var(--paper); background: var(--ink); }
+    .menu-button { display: none; border: 0; background: none; cursor: pointer; padding: .5rem; }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(280px, .85fr);
+      gap: 5vw;
+      align-items: center;
+      padding: clamp(4rem, 9vh, 8rem) 0;
+    }
+    .eyebrow {
+      margin: 0 0 1.3rem;
+      display: flex;
+      align-items: center;
+      gap: .65rem;
+      color: var(--muted);
+      font: 500 .7rem "DM Mono", monospace;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before { content: ""; width: 1.8rem; height: 1px; background: currentColor; }
+    h1 {
+      max-width: 900px;
+      margin: 0;
+      font-size: clamp(4.2rem, 10vw, 10rem);
+      line-height: .78;
+      letter-spacing: -.075em;
+      font-weight: 600;
+    }
+    h1 em {
+      display: block;
+      margin-left: clamp(1rem, 8vw, 8rem);
+      color: var(--coral);
+      font-family: "Playfair Display", serif;
+      font-weight: 600;
+      letter-spacing: -.055em;
+    }
+    .hero-copy { align-self: end; padding-bottom: .6rem; }
+    .hero-copy p {
+      max-width: 34rem;
+      margin: 0 0 2rem;
+      font-size: clamp(1rem, 1.5vw, 1.25rem);
+      line-height: 1.7;
+      color: #4f4b45;
+    }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      gap: .8rem;
+      min-height: 3.5rem;
+      padding: 0 1.4rem;
+      color: var(--white);
+      background: var(--ink);
+      border: 1px solid var(--ink);
+      border-radius: 100px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: transform .25s ease, background .25s ease, color .25s ease;
+    }
+    .button:hover { color: var(--ink); background: transparent; transform: translateY(-3px); }
+    .button svg { width: 1.1rem; transition: transform .25s ease; }
+    .button:hover svg { transform: translate(3px, -3px); }
+    .hero-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font: .68rem "DM Mono", monospace;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+    .scroll-cue { display: flex; align-items: center; gap: .7rem; }
+    .scroll-cue::before {
+      content: "↓";
+      width: 1.7rem;
+      height: 1.7rem;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+    }
+
+    main { overflow: hidden; }
+    .marquee {
+      padding: 1rem 0;
+      color: var(--paper);
+      background: var(--ink);
+      transform: rotate(-1.2deg) scale(1.02);
+      overflow: hidden;
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marquee 22s linear infinite;
+    }
+    .marquee-track span {
+      padding-right: 2rem;
+      font-family: "Playfair Display", serif;
+      font-style: italic;
+      font-size: clamp(1.4rem, 2.5vw, 2.4rem);
+      white-space: nowrap;
+    }
+    .marquee-track i { color: var(--coral); font-style: normal; }
+    @keyframes marquee { to { transform: translateX(-50%); } }
+
+    .section { padding: clamp(6rem, 12vw, 11rem) var(--pad); }
+    .section-heading {
+      display: grid;
+      grid-template-columns: minmax(12rem, .5fr) minmax(0, 1fr);
+      gap: 3rem;
+      align-items: end;
+      margin-bottom: clamp(3rem, 7vw, 6rem);
+    }
+    .section-heading h2 {
+      margin: 0;
+      max-width: 13ch;
+      font-size: clamp(3rem, 7vw, 7rem);
+      font-weight: 600;
+      line-height: .92;
+      letter-spacing: -.065em;
+    }
+    .section-heading h2 em { font-family: "Playfair Display", serif; color: var(--coral); }
+    .section-note {
+      max-width: 30rem;
+      justify-self: end;
+      color: var(--muted);
+      line-height: 1.75;
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .6rem;
+      margin-bottom: 2rem;
+    }
+    .filter-button {
+      border: 1px solid var(--line);
+      border-radius: 100px;
+      color: var(--muted);
+      background: transparent;
+      padding: .75rem 1rem;
+      cursor: pointer;
+      font: 500 .68rem "DM Mono", monospace;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      transition: .25s ease;
+    }
+    .filter-button:hover, .filter-button.active { color: var(--paper); border-color: var(--ink); background: var(--ink); }
+
+    .work-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: clamp(1.2rem, 2.5vw, 2.5rem);
+      align-items: start;
+    }
+    .project { grid-column: span 7; transition: opacity .35s ease, transform .35s ease; }
+    .project:nth-child(2), .project:nth-child(3) { grid-column: span 5; }
+    .project:nth-child(3) { margin-top: 5rem; }
+    .project:nth-child(4) { margin-top: -2rem; }
+    .project.hidden { display: none; }
+    .project-art {
+      position: relative;
+      aspect-ratio: 1.25;
+      overflow: hidden;
+      background: var(--paper-deep);
+    }
+    .project:nth-child(2) .project-art, .project:nth-child(3) .project-art { aspect-ratio: .92; }
+    .project-art::after {
+      content: "View case study ↗";
+      position: absolute;
+      right: 1rem;
+      bottom: 1rem;
+      padding: .75rem 1rem;
+      color: var(--paper);
+      background: var(--ink);
+      border-radius: 100px;
+      font: .62rem "DM Mono", monospace;
+      letter-spacing: .06em;
+      transform: translateY(150%);
+      transition: transform .35s ease;
+    }
+    .project:hover .project-art::after { transform: translateY(0); }
+    .project-meta { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding-top: 1rem; }
+    .project-meta h3 { margin: 0; font-size: clamp(1.25rem, 2vw, 1.8rem); letter-spacing: -.035em; }
+    .project-meta span { color: var(--muted); font: .65rem "DM Mono", monospace; text-transform: uppercase; }
+
+    .art-arc { background: #e0d6c5; }
+    .art-arc .sun { position: absolute; width: 34%; aspect-ratio: 1; border-radius: 50%; background: var(--coral); top: -5%; right: 9%; }
+    .art-arc .arch { position: absolute; width: 47%; height: 76%; left: 12%; bottom: -18%; border: 3.6vw solid var(--green); border-bottom: 0; border-radius: 50% 50% 0 0; }
+    .art-arc .word { position: absolute; left: 8%; top: 12%; z-index: 2; font: 600 clamp(3rem, 9vw, 8rem)/.8 "Playfair Display", serif; letter-spacing: -.08em; }
+    .art-arc .word small { display: block; margin-left: 18%; color: var(--white); font-size: .48em; font-style: italic; }
+    .art-arc .stamp { position: absolute; right: 8%; bottom: 10%; width: 5.5rem; aspect-ratio: 1; display: grid; place-items: center; border: 1px solid var(--ink); border-radius: 50%; font: .55rem "DM Mono", monospace; text-align: center; transform: rotate(12deg); }
+
+    .art-certificate { display: grid; place-items: center; padding: 12%; background: #274b3e; }
+    .certificate {
+      width: 100%;
+      aspect-ratio: .72;
+      padding: 9%;
+      color: #2b2a27;
+      background: #f5ebd5;
+      border: 1px solid #cfab65;
+      box-shadow: 16px 18px 0 rgba(0,0,0,.18);
+      transform: rotate(-4deg);
+      text-align: center;
+    }
+    .cert-mark { width: 3rem; height: 3rem; margin: 0 auto 18%; border: 1px solid var(--coral); border-radius: 50% 50% 20% 50%; display: grid; place-items: center; color: var(--coral); font-family: serif; }
+    .certificate small { font: .48rem "DM Mono", monospace; letter-spacing: .16em; text-transform: uppercase; }
+    .certificate strong { display: block; margin: 8% 0 5%; font: 600 clamp(1.7rem, 4vw, 3.8rem)/.9 "Playfair Display", serif; }
+    .certificate .signature { margin-top: 18%; font-family: "Playfair Display", serif; font-style: italic; font-size: 1.2rem; }
+
+    .art-flora { background: #d9654d; }
+    .art-flora .petal { position: absolute; width: 45%; height: 26%; border-radius: 100% 0 100% 0; background: #f3c96f; transform-origin: bottom right; left: 4%; top: 35%; }
+    .art-flora .petal:nth-child(2) { transform: rotate(72deg); }
+    .art-flora .petal:nth-child(3) { transform: rotate(144deg); }
+    .art-flora .petal:nth-child(4) { transform: rotate(216deg); }
+    .art-flora .petal:nth-child(5) { transform: rotate(288deg); }
+    .art-flora .flora-name { position: absolute; z-index: 2; right: 8%; bottom: 8%; color: var(--white); text-align: right; font: 600 clamp(2.3rem, 5vw, 5rem)/.8 "Playfair Display", serif; }
+    .art-flora .flora-name small { display: block; font: .58rem "DM Mono", monospace; letter-spacing: .18em; text-transform: uppercase; margin-top: 1rem; }
+
+    .art-muse { background: #d9c4a3; }
+    .art-muse .muse-card { position: absolute; inset: 9% 15%; border: 1px solid var(--ink); background: #eee4d3; transform: rotate(3deg); }
+    .art-muse .muse-card::before { content: "M"; position: absolute; inset: 8%; display: grid; place-items: center; border: 1px solid var(--ink); color: var(--green); font: 600 clamp(7rem, 17vw, 16rem)/1 "Playfair Display", serif; }
+    .art-muse .muse-label { position: absolute; z-index: 2; left: 6%; bottom: 10%; padding: 1rem 1.2rem; color: var(--white); background: var(--coral); font: .65rem "DM Mono", monospace; letter-spacing: .12em; text-transform: uppercase; transform: rotate(-7deg); }
+
+    .services { color: var(--paper); background: var(--green); }
+    .services .section-heading h2 em { color: #f2bd64; }
+    .services .eyebrow, .services .section-note { color: rgba(244,239,229,.7); }
+    .service-list { border-top: 1px solid rgba(244,239,229,.3); }
+    .service-row {
+      display: grid;
+      grid-template-columns: 5rem 1fr minmax(14rem, .65fr) 2rem;
+      gap: 2rem;
+      align-items: center;
+      padding: 2.25rem 0;
+      border-bottom: 1px solid rgba(244,239,229,.3);
+      transition: padding .25s ease, color .25s ease;
+    }
+    .service-row:hover { padding-left: 1rem; color: #f2bd64; }
+    .service-row > span:first-child { font: .7rem "DM Mono", monospace; color: rgba(244,239,229,.6); }
+    .service-row h3 { margin: 0; font: 600 clamp(2rem, 4.5vw, 4.7rem)/1 "Playfair Display", serif; }
+    .service-row p { margin: 0; color: rgba(244,239,229,.68); line-height: 1.65; }
+    .service-row b { font-size: 1.5rem; font-weight: 400; }
+
+    .process {
+      position: relative;
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: clamp(3rem, 8vw, 9rem);
+    }
+    .process-intro { position: sticky; top: 2rem; align-self: start; }
+    .process-intro h2 { margin: 0 0 1.5rem; font-size: clamp(3rem, 6vw, 6rem); line-height: .9; letter-spacing: -.06em; }
+    .process-intro h2 em { font-family: "Playfair Display", serif; color: var(--coral); }
+    .process-intro p { max-width: 28rem; color: var(--muted); line-height: 1.7; }
+    .steps { counter-reset: process; }
+    .step {
+      counter-increment: process;
+      display: grid;
+      grid-template-columns: 4rem 1fr;
+      gap: 1.5rem;
+      padding: 2.25rem 0 3.5rem;
+      border-top: 1px solid var(--line);
+    }
+    .step::before { content: "0" counter(process); font: .72rem "DM Mono", monospace; color: var(--coral); padding-top: .5rem; }
+    .step h3 { margin: 0 0 .7rem; font: 600 clamp(2rem, 4vw, 3.8rem)/1 "Playfair Display", serif; }
+    .step p { max-width: 32rem; margin: 0; color: var(--muted); line-height: 1.7; }
+
+    .testimonial { padding: 0 var(--pad) clamp(6rem, 12vw, 11rem); }
+    blockquote { margin: 0; padding: clamp(3rem, 7vw, 7rem); background: var(--paper-deep); position: relative; }
+    blockquote::before { content: "“"; position: absolute; top: -1.5rem; left: 3vw; color: var(--coral); font: 10rem/1 "Playfair Display", serif; }
+    blockquote p { position: relative; margin: 0 auto 2rem; max-width: 25ch; text-align: center; font: 600 clamp(2rem, 4.4vw, 4.5rem)/1.08 "Playfair Display", serif; }
+    blockquote footer { text-align: center; color: var(--muted); font: .65rem "DM Mono", monospace; letter-spacing: .1em; text-transform: uppercase; }
+
+    .contact { padding: clamp(5rem, 9vw, 8rem) var(--pad); color: var(--paper); background: var(--coral); }
+    .contact-top { display: grid; grid-template-columns: .5fr 1fr; gap: 3rem; align-items: start; }
+    .contact .eyebrow { color: rgba(244,239,229,.78); }
+    .contact h2 { margin: 0; font-size: clamp(3.6rem, 9vw, 9rem); line-height: .82; letter-spacing: -.07em; }
+    .contact h2 em { display: block; font-family: "Playfair Display", serif; }
+    .contact-action { display: flex; justify-content: flex-end; margin-top: 4rem; }
+    .contact-link {
+      width: clamp(11rem, 20vw, 15rem);
+      aspect-ratio: 1;
+      display: grid;
+      place-items: center;
+      color: var(--paper);
+      border: 1px solid rgba(244,239,229,.75);
+      border-radius: 50%;
+      text-decoration: none;
+      text-align: center;
+      font-weight: 600;
+      transition: transform .35s ease, color .35s ease, background .35s ease;
+    }
+    .contact-link:hover { color: var(--coral); background: var(--paper); transform: rotate(-8deg); }
+    .site-footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-top: 3rem;
+      margin-top: 4rem;
+      border-top: 1px solid rgba(244,239,229,.5);
+      font: .65rem "DM Mono", monospace;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .site-footer a { text-underline-offset: .3rem; }
+
+    .reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    :focus-visible { outline: 2px solid var(--coral); outline-offset: 4px; }
+
+    @media (max-width: 800px) {
+      .nav { height: 76px; }
+      .menu-button { display: block; }
+      .menu-button span { display: block; width: 1.6rem; height: 1px; margin: .38rem 0; background: var(--ink); transition: transform .25s ease; }
+      .nav-links {
+        position: absolute;
+        z-index: 10;
+        top: 76px;
+        left: var(--pad);
+        right: var(--pad);
+        padding: 1.5rem;
+        flex-direction: column;
+        align-items: stretch;
+        color: var(--paper);
+        background: var(--ink);
+        transform: translateY(-140%);
+        opacity: 0;
+        pointer-events: none;
+        transition: transform .3s ease, opacity .3s ease;
+      }
+      .nav-links.open { transform: translateY(0); opacity: 1; pointer-events: auto; }
+      .nav-links a { padding: .65rem 0; }
+      .nav-cta { text-align: center; border-color: var(--paper); }
+      .hero { grid-template-columns: 1fr; padding: 4rem 0 5rem; }
+      .hero-copy { max-width: 34rem; margin-left: 8vw; }
+      .hero-foot span:last-child { display: none; }
+      .section-heading, .process, .contact-top { grid-template-columns: 1fr; }
+      .section-note { justify-self: start; }
+      .project, .project:nth-child(2), .project:nth-child(3) { grid-column: 1 / -1; margin-top: 0; }
+      .project:nth-child(2) .project-art, .project:nth-child(3) .project-art { aspect-ratio: 1.1; }
+      .process-intro { position: static; }
+      .service-row { grid-template-columns: 2.5rem 1fr 1.5rem; gap: 1rem; }
+      .service-row p { display: none; }
+      .contact-action { justify-content: flex-start; }
+    }
+    @media (max-width: 520px) {
+      h1 { font-size: clamp(3.8rem, 20vw, 6rem); }
+      .hero-copy { margin-left: 0; }
+      .hero-foot { font-size: .56rem; }
+      .section { padding-top: 5.5rem; padding-bottom: 5.5rem; }
+      .section-heading { gap: 1.5rem; }
+      .project-art::after { display: none; }
+      .step { grid-template-columns: 2.5rem 1fr; }
+      .site-footer { flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="https://heartfelt-dasik-439aac.netlify.app/#main">Skip to content</a>
+
+  <header class="site-header" id="home">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="logo" href="https://heartfelt-dasik-439aac.netlify.app/#home" aria-label="Shanese Designs home">
+        <span class="logo-mark" aria-hidden="true"><span>S</span></span>
+        <span>Shanese Designs</span>
+      </a>
+      <button class="menu-button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links">
+        <a href="https://heartfelt-dasik-439aac.netlify.app/#work">Work</a>
+        <a href="https://heartfelt-dasik-439aac.netlify.app/#services">Services</a>
+        <a href="https://heartfelt-dasik-439aac.netlify.app/#process">Process</a>
+        <a class="nav-cta" href="https://t.me/Fl0owe" target="_blank" rel="noopener">Start a project</a>
+      </div>
+    </nav>
+
+    <div class="hero">
+      <div>
+        <p class="eyebrow">Independent design studio · Available worldwide</p>
+        <h1>Ideas made <em>visible.</em></h1>
+      </div>
+      <div class="hero-copy reveal visible">
+        <p>Distinctive logos, polished certificates, and thoughtful brand identities—crafted to make your work feel as remarkable as it truly is.</p>
+        <a class="button" href="https://heartfelt-dasik-439aac.netlify.app/#work">Explore selected work
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-foot">
+      <span class="scroll-cue">Scroll to discover</span>
+      <span>Logos · Certificates · Visual Identity</span>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Brand identities <i>✦</i> Logo design <i>✦</i> Custom certificates <i>✦</i> Social graphics <i>✦</i>&nbsp;</span>
+        <span>Brand identities <i>✦</i> Logo design <i>✦</i> Custom certificates <i>✦</i> Social graphics <i>✦</i>&nbsp;</span>
+      </div>
+    </div>
+
+    <section class="section" id="work">
+      <div class="section-heading reveal visible">
+        <div>
+          <p class="eyebrow">Selected work · 2024–26</p>
+          <h2>Made to be <em>remembered.</em></h2>
+        </div>
+        <p class="section-note">A curated collection of visual worlds made for ambitious founders, creators, and organizations who care how their story is seen.</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter projects">
+        <button class="filter-button active" data-filter="all">All work</button>
+        <button class="filter-button" data-filter="identity">Brand identity</button>
+        <button class="filter-button" data-filter="certificate">Certificates</button>
+        <button class="filter-button" data-filter="logo">Logos</button>
+      </div>
+
+      <div class="work-grid">
+        <article class="project reveal visible" data-category="identity">
+          <div class="project-art art-arc" role="img" aria-label="Arca wellness brand identity in coral and green">
+            <div class="sun"></div><div class="arch"></div>
+            <div class="word">Arca<small>wellness</small></div>
+            <div class="stamp">EST.<br>2025</div>
+          </div>
+          <div class="project-meta"><h3>Arca Wellness</h3><span>Identity · Packaging</span></div>
+        </article>
+
+        <article class="project reveal visible" data-category="certificate">
+          <div class="project-art art-certificate" role="img" aria-label="Elegant custom achievement certificate">
+            <div class="certificate">
+              <div class="cert-mark">S</div>
+              <small>Certificate of achievement</small>
+              <strong>Made for<br>great things.</strong>
+              <small>Presented with distinction</small>
+              <div class="signature">Shanese</div>
+            </div>
+          </div>
+          <div class="project-meta"><h3>Distinction Series</h3><span>Certificate system</span></div>
+        </article>
+
+        <article class="project reveal visible" data-category="logo">
+          <div class="project-art art-flora" role="img" aria-label="Bold floral logo for Flora House">
+            <i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i>
+            <div class="flora-name">Flora<br>House<small>Creative botanicals</small></div>
+          </div>
+          <div class="project-meta"><h3>Flora House</h3><span>Logo · Art direction</span></div>
+        </article>
+
+        <article class="project reveal visible" data-category="identity">
+          <div class="project-art art-muse" role="img" aria-label="Editorial monogram design for Muse Studio">
+            <div class="muse-card"></div><div class="muse-label">Muse Studio · Identity</div>
+          </div>
+          <div class="project-meta"><h3>Muse Studio</h3><span>Identity · Editorial</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="section-heading reveal visible">
+        <div>
+          <p class="eyebrow">What I create</p>
+          <h2>Design that does the <em>talking.</em></h2>
+        </div>
+        <p class="section-note">Every project is personal, collaborative, and built around what your audience needs to feel—not a recycled template.</p>
+      </div>
+      <div class="service-list">
+        <article class="service-row reveal visible"><span>01</span><h3>Logo Design</h3><p>Original marks and flexible logo systems made to work everywhere your brand appears.</p><b>↗</b></article>
+        <article class="service-row reveal visible"><span>02</span><h3>Brand Identity</h3><p>A complete visual language—from color and type to art direction and brand guidelines.</p><b>↗</b></article>
+        <article class="service-row reveal visible"><span>03</span><h3>Certificates</h3><p>Custom recognition and achievement certificates that feel credible, polished, and special.</p><b>↗</b></article>
+        <article class="service-row reveal visible"><span>04</span><h3>Social Design</h3><p>Distinctive content templates that keep your visual presence consistent and engaging.</p><b>↗</b></article>
+      </div>
+    </section>
+
+    <section class="section process" id="process">
+      <div class="process-intro reveal visible">
+        <p class="eyebrow">The process</p>
+        <h2>Clear, kind &amp; <em>collaborative.</em></h2>
+        <p>No design jargon maze. Just a thoughtful, guided process that turns your ideas into a visual identity you’re proud to share.</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal visible"><div><h3>Discover</h3><p>We begin with your story, goals, audience, and taste—getting clear on what your design needs to communicate.</p></div></article>
+        <article class="step reveal visible"><div><h3>Define</h3><p>I shape a focused creative direction, giving the project a strong visual point of view before design begins.</p></div></article>
+        <article class="step reveal visible"><div><h3>Design</h3><p>Your concept comes to life through considered typography, color, composition, and meaningful details.</p></div></article>
+        <article class="step reveal visible"><div><h3>Deliver</h3><p>After refinement and approval, you receive polished, practical files ready to use with confidence.</p></div></article>
+      </div>
+    </section>
+
+    <section class="testimonial">
+      <blockquote class="reveal visible">
+        <p>“The final design felt like us—only clearer, bolder, and more beautiful than we knew how to express.”</p>
+        <footer>Client note · Brand identity project</footer>
+      </blockquote>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-top">
+        <p class="eyebrow">Have something in mind?</p>
+        <h2>Let’s make it <em>unmissable.</em></h2>
+      </div>
+      <div class="contact-action">
+        <a class="contact-link" href="https://t.me/Fl0owe" target="_blank" rel="noopener">Start your<br>project ↗</a>
+      </div>
+      <footer class="site-footer">
+        <span>© <span id="year">2026</span> Shanese Designs</span>
+        <a href="https://t.me/Fl0owe" target="_blank" rel="noopener">Telegram · @Fl0owe</a>
+        <a href="https://heartfelt-dasik-439aac.netlify.app/#home">Back to top ↑</a>
+      </footer>
+    </section>
+  </main>
+
+  <script>
+    const menuButton = document.querySelector('.menu-button');
+    const navLinks = document.querySelector('.nav-links');
+
+    menuButton.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', isOpen);
+      menuButton.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+    }));
+
+    const filterButtons = document.querySelectorAll('.filter-button');
+    const projects = document.querySelectorAll('.project');
+    filterButtons.forEach(button => button.addEventListener('click', () => {
+      filterButtons.forEach(item => item.classList.remove('active'));
+      button.classList.add('active');
+      const filter = button.dataset.filter;
+      projects.forEach(project => project.classList.toggle('hidden', filter !== 'all' && project.dataset.category !== filter));
+    }));
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach(element => observer.observe(element));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+
+</body></html>
